@@ -1,10 +1,8 @@
 <div align="center">
  
-# <b>𝗛𝗘𝗘𝗟𝗔 𝗞</b>
+<img src="banner.png" width="100%" alt="Heela K, AI and Data Science Engineer" />
  
-### 𝐀𝐈 & 𝐃𝐚𝐭𝐚 𝐒𝐜𝐢𝐞𝐧𝐜𝐞 𝐄𝐧𝐠𝐢𝐧𝐞𝐞𝐫
- 
-𝑮𝒆𝒏𝒆𝒓𝒂𝒕𝒊𝒗𝒆 𝑨𝑰  ✦  𝑴𝒂𝒄𝒉𝒊𝒏𝒆 𝑳𝒆𝒂𝒓𝒏𝒊𝒏𝒈  ✦  𝑳𝑳𝑴 𝑨𝒑𝒑𝒍𝒊𝒄𝒂𝒕𝒊𝒐𝒏𝒔
+<br>
  
 *Building LLM-powered products, from retrieval pipelines to full-stack applications, and turning raw data into systems people can actually use.*
  
@@ -178,6 +176,7 @@ I'm open to AI / Data Science / GenAI roles and collaborations.
 [![Portfolio](https://img.shields.io/badge/View%20Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://heela-portfolio-magic.lovable.app/)
  
 </div>
+ 
  
 
  
